@@ -1,0 +1,26 @@
+# Geometry and measurement calibration thresholds
+
+calibration:
+  # Base assumptions
+  default_head_to_toe_ratio: 0.13 # Rough estimation if feet are occluded
+  
+measurement_ratios:
+  # Ratios of standard body parts to full height (approximate fallback)
+  shoulder_to_height: 0.23
+  arm_to_height: 0.44
+  leg_to_height: 0.53
+
+tolerances:
+  symmetry_max_diff_cm: 2.0
+  max_pose_z_depth: 0.3 # Max allowed twist in front view
+
+landmarks:
+  # Important landmarks mappings to MediaPipe indices
+  # 11, 12 - shoulders
+  # 23, 24 - hips
+  # 13, 14 - elbows
+  # 15, 16 - wrists
+  # 25, 26 - knees
+  # 27, 28 - ankles
+  # 31, 32 - feet
+  ignore_confidence_below: 0.6

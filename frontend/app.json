@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "FreeBie",
+    "slug": "freebie",
+    "scheme": "freebie",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.freebie.app"
+    },
+    "android": {
+      "package": "com.freebie.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/icon.png",
+        "monochromeImage": "./assets/icon.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-web-browser",
+      "expo-router",
+      "expo-location"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6bdb93de-00e6-4484-8583-f4062862f39f"
+      }
+    }
+  }
+}

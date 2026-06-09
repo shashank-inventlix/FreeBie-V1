@@ -1,0 +1,70 @@
+# Standard size charts in centimeters
+
+categories:
+  shirt:
+    S:
+      chest_min: 88
+      chest_max: 96
+      waist_min: 73
+      waist_max: 81
+    M:
+      chest_min: 96
+      chest_max: 104
+      waist_min: 81
+      waist_max: 89
+    L:
+      chest_min: 104
+      chest_max: 112
+      waist_min: 89
+      waist_max: 97
+    XL:
+      chest_min: 112
+      chest_max: 124
+      waist_min: 97
+      waist_max: 109
+
+  t_shirt:
+    S:
+      chest_min: 88
+      chest_max: 96
+    M:
+      chest_min: 96
+      chest_max: 104
+    L:
+      chest_min: 104
+      chest_max: 112
+    XL:
+      chest_min: 112
+      chest_max: 124
+
+  jeans:
+    "28":
+      waist_min: 71
+      waist_max: 73.5
+      hip_min: 86
+      hip_max: 88.5
+    "30":
+      waist_min: 76
+      waist_max: 78.5
+      hip_min: 91
+      hip_max: 93.5
+    "32":
+      waist_min: 81
+      waist_max: 83.5
+      hip_min: 96
+      hip_max: 98.5
+    "34":
+      waist_min: 86
+      waist_max: 88.5
+      hip_min: 101
+      hip_max: 103.5
+    "36":
+      waist_min: 91
+      waist_max: 93.5
+      hip_min: 106
+      hip_max: 108.5
+    "38":
+      waist_min: 96
+      waist_max: 98.5
+      hip_min: 111
+      hip_max: 113.5

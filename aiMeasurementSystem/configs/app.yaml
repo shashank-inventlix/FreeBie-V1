@@ -1,0 +1,23 @@
+app:
+  name: "aiMeasurementSystem"
+  version: "1.0.0"
+  log_level: "INFO"
+
+server:
+  host: "0.0.0.0"
+  port: 8001
+  workers: 4
+
+api:
+  prefix: "/api/v1"
+
+models:
+  mediapipe_pose:
+    static_image_mode: true
+    model_complexity: 2
+    enable_segmentation: true
+    min_detection_confidence: 0.5
+    min_tracking_confidence: 0.5
+  
+  mediapipe_segmentation:
+    model_selection: 1 # 0 for general, 1 for landscape (faster/selfie)

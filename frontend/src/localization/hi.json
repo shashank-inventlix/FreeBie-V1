@@ -1,0 +1,81 @@
+{
+  "common": {
+    "appName": "फ्रीबी",
+    "submit": "जमा करें",
+    "cancel": "रद्द करें",
+    "save": "सुरक्षित करें",
+    "delete": "हटाएं",
+    "retry": "पुनः प्रयास करें",
+    "loading": "लोड हो रहा है...",
+    "error": "कुछ गलत हो गया",
+    "success": "सफलता",
+    "next": "आगे",
+    "back": "पीछे",
+    "confirm": "पुष्टि करें",
+    "or": "अथवा"
+  },
+  "auth": {
+    "login": {
+      "title": "स्वागत है",
+      "subtitle": "अपने फ्रीबी खाते में लॉग इन करें",
+      "emailLabel": "ईमेल पता",
+      "emailPlaceholder": "अपना ईमेल दर्ज करें",
+      "passwordLabel": "पासवर्ड",
+      "passwordPlaceholder": "अपना पासवर्ड दर्ज करें",
+      "forgotPassword": "पासवर्ड भूल गए?",
+      "submitButton": "लॉग इन करें",
+      "noAccount": "खाता नहीं है?",
+      "signUpLink": "पंजीकरण करें"
+    },
+    "signup": {
+      "title": "खाता बनाएं",
+      "subtitle": "फ्रीबी में शामिल हों और प्रीमियम खरीदारी करें",
+      "nameLabel": "पूरा नाम",
+      "namePlaceholder": "अपना पूरा नाम दर्ज करें",
+      "emailLabel": "ईमेल पता",
+      "emailPlaceholder": "अपना ईमेल दर्ज करें",
+      "passwordLabel": "पासवर्ड",
+      "passwordPlaceholder": "एक सुरक्षित पासवर्ड बनाएं",
+      "termsText": "मैं सेवा की शर्तों और गोपनीयता नीति से सहमत हूँ",
+      "submitButton": "खाता बनाएं",
+      "hasAccount": "पहले से खाता है?",
+      "loginLink": "लॉग इन करें"
+    },
+    "verifyEmail": {
+      "title": "ईमेल सत्यापित करें",
+      "subtitle": "हमने आपके ईमेल पर 6 अंकों का ओटीपी भेजा है",
+      "otpLabel": "सत्यापन कोड",
+      "submitButton": "कोड सत्यापित करें",
+      "resendCode": "कोड पुनः भेजें",
+      "timer": "कोड दोबारा भेजने का समय: {{seconds}} सेकंड"
+    },
+    "forgotPassword": {
+      "title": "पासवर्ड भूल गए",
+      "subtitle": "पासवर्ड रीसेट करने के लिए पंजीकृत ईमेल दर्ज करें",
+      "emailLabel": "ईमेल पता",
+      "emailPlaceholder": "अपना ईमेल दर्ज करें",
+      "submitButton": "रीसेट ओटीपी भेजें"
+    },
+    "verifyResetOtp": {
+      "title": "रीसेट सत्यापन",
+      "subtitle": "अपने ईमेल पर भेजा गया 6 अंकों का ओटीपी कोड दर्ज करें",
+      "submitButton": "ओटीपी सत्यापित करें"
+    },
+    "resetPassword": {
+      "title": "पासवर्ड रीसेट करें",
+      "subtitle": "अपने खाते के लिए एक नया सुरक्षित पासवर्ड बनाएं",
+      "passwordLabel": "नया पासवर्ड",
+      "passwordPlaceholder": "नया सुरक्षित पासवर्ड दर्ज करें",
+      "confirmPasswordLabel": "पासवर्ड की पुष्टि करें",
+      "confirmPasswordPlaceholder": "दोबारा नया पासवर्ड दर्ज करें",
+      "submitButton": "पासवर्ड अपडेट करें"
+    }
+  },
+  "validation": {
+    "required": "यह फ़ील्ड आवश्यक है",
+    "emailInvalid": "कृपया एक मान्य ईमेल पता दर्ज करें",
+    "passwordLength": "पासवर्ड कम से कम 8 अक्षर का होना चाहिए",
+    "passwordMismatch": "पासवर्ड मेल नहीं खाते",
+    "otpInvalid": "कृपया 6 अंकों का ओटीपी दर्ज करें"
+  }
+}

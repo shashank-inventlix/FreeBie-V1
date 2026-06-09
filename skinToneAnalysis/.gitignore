@@ -1,0 +1,44 @@
+# Virtual Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Datasets & Weights (Do not push large data to GitHub)
+datasets/
+datasets_split/
+datasets_processed/
+outputs/
+*.pth
+*.pt
+*.zip
+
+# Environment Variables
+.env
+.env.local
+
+# Python standard ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing and Notebooks
+.pytest_cache/
+.ipynb_checkpoints/

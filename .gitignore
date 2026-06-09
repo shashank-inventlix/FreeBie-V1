@@ -1,0 +1,38 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# Mobile Apps (Expo / React Native)
+.expo/
+*.jks
+*.keystore
+
+# Large datasets and models
+*.pth
+*.pt
+datasets/
+outputs/

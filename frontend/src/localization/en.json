@@ -1,0 +1,81 @@
+{
+  "common": {
+    "appName": "FreeBie",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "retry": "Retry",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "success": "Success",
+    "next": "Next",
+    "back": "Back",
+    "confirm": "Confirm",
+    "or": "or"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome Back",
+      "subtitle": "Sign in to access your FreeBie account",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "forgotPassword": "Forgot Password?",
+      "submitButton": "Sign In",
+      "noAccount": "Don't have an account?",
+      "signUpLink": "Sign Up"
+    },
+    "signup": {
+      "title": "Create Account",
+      "subtitle": "Join FreeBie and shop the premium way",
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Enter your full name",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "passwordLabel": "Password",
+      "passwordPlaceholder": "Create a secure password",
+      "termsText": "I agree to the Terms of Service & Privacy Policy",
+      "submitButton": "Create Account",
+      "hasAccount": "Already have an account?",
+      "loginLink": "Sign In"
+    },
+    "verifyEmail": {
+      "title": "Verify Your Email",
+      "subtitle": "We have sent a 6-digit OTP code to your email",
+      "otpLabel": "Verification Code",
+      "submitButton": "Verify Code",
+      "resendCode": "Resend Code",
+      "timer": "Resend code in {{seconds}}s"
+    },
+    "forgotPassword": {
+      "title": "Forgot Password",
+      "subtitle": "Enter your registered email to receive a password reset OTP",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "Enter your email address",
+      "submitButton": "Send Reset OTP"
+    },
+    "verifyResetOtp": {
+      "title": "Reset Verification",
+      "subtitle": "Enter the 6-digit OTP sent to your registered email",
+      "submitButton": "Verify Reset Code"
+    },
+    "resetPassword": {
+      "title": "Reset Password",
+      "subtitle": "Create a new secure password for your account",
+      "passwordLabel": "New Password",
+      "passwordPlaceholder": "Enter new secure password",
+      "confirmPasswordLabel": "Confirm Password",
+      "confirmPasswordPlaceholder": "Re-enter new secure password",
+      "submitButton": "Update Password"
+    }
+  },
+  "validation": {
+    "required": "This field is required",
+    "emailInvalid": "Please enter a valid email address",
+    "passwordLength": "Password must be at least 8 characters long",
+    "passwordMismatch": "Passwords do not match",
+    "otpInvalid": "Please enter a valid 6-digit verification code"
+  }
+}
